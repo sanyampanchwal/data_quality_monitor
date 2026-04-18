@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+outputs/
+data/sources/raw.db
+data/sources/api_data.json
+data/sources/raw_csv.csv
+data/sources/*.parquet
+.DS_Store
